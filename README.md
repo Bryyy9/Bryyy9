@@ -12,8 +12,7 @@
 
 - Full-stack developer focusing on **TypeScript**, **JavaScript**, and **Java**
 - Building modern web apps with React, Next.js, and Tailwind CSS
-- Exploring mobile development and mapping technologies (Leaflet, GIS)
-- Currently pursuing my degree at **Universitas Negeri Surabaya**
+
 
 ## Tech Stack
 
